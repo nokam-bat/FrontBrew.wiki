@@ -1,5 +1,3 @@
-# Planning Scrum
-
 Durée du projet : **9 semaines**
 Méthodologie : **Scrum**, avec des sprints de 2 semaines (sauf Sprint 0)
 
