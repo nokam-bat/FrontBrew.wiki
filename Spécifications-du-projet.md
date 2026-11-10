@@ -1,5 +1,3 @@
-# Spécifications du projet
-
 ## Objectif
 
 Créer une application frontend en Vue.js qui consomme les données d'une **API externe** parmi les suivantes :
